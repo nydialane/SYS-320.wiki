@@ -43,3 +43,17 @@ Gets the DNS Server IPs for Ethernet interface and one displays the first one
 `(Get-DnsClientServerAddress -AddressFamily IPv4 | Where-Object {$_.INterfaceAlias -ilike "Ethernet*"}).ServerAddresses[0]`
 
 # Part 2 - Directory Listings
+
+### 8:
+
+List all the files in the working directory (.ps1) 
+
+![image](https://github.com/user-attachments/assets/2a6d3ea7-7e7d-4417-92df-ccf61fc3cc18)
+
+Set the execution policy 
+
+`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine`
+
+### 9:
+
+
