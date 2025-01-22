@@ -38,4 +38,8 @@ Hide the table headers
 
 ### 7:
 
+Gets the DNS Server IPs for Ethernet interface and one displays the first one
+
+`(Get-DnsClientServerAddress -AddressFamily IPv4 | Where-Object {$_.INterfaceAlias -ilike "Ethernet*"}).ServerAddresses[0]`
+
 # Part 2 - Directory Listings
