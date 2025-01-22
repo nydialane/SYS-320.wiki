@@ -15,3 +15,12 @@ Get the IPv4 PrefixLength from Ethernet0 Interface
 Shows what classes there are of Win32 library that start with "net"
 
 `Get-WmiObject -List | Where-Object { $_.Name -ilike "Win32_Net*" }`
+
+4:
+
+Shows what classes there are of Win32 library that start with "net" sorted alphabetically
+
+`Get-WmiObject -List | Where-Object { $_.Name -ilike "Win32_Net*" } | Sort-Object`
+
+5:
+
