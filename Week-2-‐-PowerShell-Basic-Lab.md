@@ -56,4 +56,13 @@ Set the execution policy
 
 ### 9:
 
+Creates a folder called "outfolder" if it doesn't already exist
+
+![image](https://github.com/user-attachments/assets/27456bcf-302a-4783-89d4-58b2c9fabf03)
+
+
+### 10:
+
+
+### 11:
 
