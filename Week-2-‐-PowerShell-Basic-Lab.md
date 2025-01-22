@@ -26,9 +26,15 @@ Shows what classes there are of Win32 library that start with "net" sorted alpha
 
 ### 5:
 
+Gets DHCP Server IP
+
+`Get-CimInstance Win32_NetworkAdapterConfiguration | Where-Object {$_.DHCPEnable -eq $true} | Select-Object DHCPServer`
 
 ### 6:
 
+Hide the table headers
+
+`Get-CimInstance Win32_NetworkAdapterConfiguration | Where-Object {$_.DHCPEnable -eq $true} | Select-Object -ExpandProperty DHCPServer`
 
 ### 7:
 
