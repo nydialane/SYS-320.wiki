@@ -3,4 +3,4 @@ Welcome to the SYS-320 wiki!
 
 How to push to GIT:
 
-![image](https://github.com/user-attachments/assets/6b890db8-36f6-4997-85ab-e9c442a0937d)
+![image](https://github.com/user-attachments/assets/ac21c1e6-c241-46de-bae4-6c1f39f743df)
